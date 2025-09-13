@@ -22,7 +22,7 @@
         <dcterms:creator rdf:resource="https://orcid.org/0000-0002-4505-4593"/>
         <dcterms:created>2025-05-06</dcterms:created>
         <dcterms:modified>2025-09-03</dcterms:modified>
-        <dcterms:hasVersion>0.1.0</dcterms:hasVersion>
+        <dcterms:hasVersion>0.1.1</dcterms:hasVersion>
         <dcterms:isVersionOf rdf:resource="http://purl.org/mit/mmo/modules/soho"/>
         <!--<dcterms:issued>2025-XX-XX</dcterms:issued>-->
         <dcterms:license rdf:resource="https://opensource.org/licenses/MIT"/>
@@ -34,7 +34,7 @@
             This module integrates selected concepts from the SOHO ontology into the Meta Mesh Ontology.
             It supports reasoning-compatible classification while preserving original semantic context.
         </rdfs:comment>
-        <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.1.0</owl:versionInfo>
+        <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.1.1</owl:versionInfo>
         <skos:changeNote rdf:resource="https://www.w3.org/2009/08/skos-reference/skos.html"/>
     </owl:Ontology>
 
@@ -51,11 +51,11 @@
         <mmo:isBFOCompliant xsd:datatype="xsd:boolean">true</mmo:isBFOCompliant>
         <mmo:scope>specific</mmo:scope>
         <mmo:useCase>Integration of SOHO concepts into the MMO</mmo:useCase>
-        <mmo:definesClass rdf:resource="http://www.semanticweb.org/navyarenjith/ontologies/2022/7/untitled-ontology-75#10091a01"/>
-        <mmo:definesClass rdf:resource="http://www.semanticweb.org/navyarenjith/ontologies/2022/7/untitled-ontology-75#10063001"/>
-        <mmo:definesClass rdf:resource="http://www.semanticweb.org/navyarenjith/ontologies/2022/7/untitled-ontology-75#100710001"/>
-        <mmo:definesClass rdf:resource="http://www.semanticweb.org/navyarenjith/ontologies/2022/7/untitled-ontology-75#100850001"/>
-        <mmo:definesClass rdf:resource="http://www.semanticweb.org/navyarenjith/ontologies/2022/7/untitled-ontology-75#10091601"/>
+        <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/soho#10091a01"/>
+        <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/soho#10063001"/>
+        <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/soho#100710001"/>
+        <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/soho#100850001"/>
+        <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/soho5#10091601"/>
     </mmo:OntologyModule>
 
     <!-- Captures the volume or intensity of labor demanded from a person. -->
