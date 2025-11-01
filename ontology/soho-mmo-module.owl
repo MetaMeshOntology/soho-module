@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rdf:RDF xmlns:mmo="http://purl.org/mit/mmo#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <owl:Ontology rdf:about="http://purl.org/mit/mmo/modules/soho">
+    <dc:title>SOHO Ontology Module for Meta Mesh Ontology</dc:title>
+    <dc:description xml:lang="en">This module integrates selected concepts from the SOHO ontology into the Meta Mesh Ontology. It supports reasoning-compatible classification while preserving original semantic context.</dc:description>
+    <dc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dcterms:title>SOHO Ontology Module for Meta Mesh Ontology</dcterms:title>
+    <dcterms:contributor>Dr. Rogério Blitz</dcterms:contributor>
+    <dcterms:creator>
+      <foaf:Person rdf:about="https://orcid.org/0000-0002-4505-4593">
+        <foaf:name>Dr. Rogério Blitz</foaf:name>
+        <rdfs:label xml:lang="en">Dr. Rogério Blitz</rdfs:label>
+        <rdfs:comment xml:lang="en">Ontology creator identified via ORCID.</rdfs:comment>
+      </foaf:Person>
+    </dcterms:creator>
+    <dcterms:created>2025-05-06</dcterms:created>
+    <dcterms:modified>2025-10-30</dcterms:modified>
+    <dcterms:hasVersion>1.0.0</dcterms:hasVersion>
+    <dcterms:isVersionOf rdf:resource="http://purl.org/mit/mmo/modules/soho"/>
+    <dcterms:issued>2025-10-30</dcterms:issued>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dcterms:publisher>Dr. Rogério Blitz</dcterms:publisher>
+    <dcterms:rights>This work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).</dcterms:rights>
+    <dcterms:rightsHolder>Dr. Rogério Blitz</dcterms:rightsHolder>
+    <rdfs:label>SOHO Ontology Module</rdfs:label>
+    <rdfs:comment>This module integrates selected concepts from the SOHO ontology into the Meta Mesh Ontology. It supports reasoning-compatible classification while preserving original semantic context.</rdfs:comment>
+    <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1.0.0</owl:versionInfo>
+    <skos:changeNote rdf:resource="https://www.w3.org/2009/08/skos-reference/skos.html"/>
+  </owl:Ontology>
+  <owl:Ontology rdf:about="http://purl.org/mit/mmo/cdf">
+    <dc:title xml:lang="en">Meta Mesh Ontology - Core Domain Framework</dc:title>
+    <dc:description xml:lang="en">Defines the Core Domain Framework (CDF) module of the Meta Mesh Ontology (MMO), which provides top-level domain anchors for integrating heterogeneous knowledge systems.</dc:description>
+    <dc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+  </owl:Ontology>
+  <owl:Class rdf:about="http://purl.org/mit/mmo/modules/soho#10091a01">
+    <rdfs:label>Amount of workload</rdfs:label>
+    <rdfs:comment>Extent of workload imposed on an individual, which can contribute to physical or psychological strain.</rdfs:comment>
+    <mmo:hasExternalParent rdf:resource="http://www.semanticweb.org/navyarenjith/ontologies/2022/7/untitled-ontology-75#10091001"/>
+    <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#SocialCohesionQuality"/>
+    <mmo:isMappedTo rdf:resource="http://purl.bioontology.org/ontology/MESH/D016526"/>
+    <mmo:isPartOfModule>
+      <mmo:OntologyModule rdf:about="http://purl.org/mit/mmo/modules/soho#Module">
+        <rdfs:label>Social Determinants of Health Ontology (SOHO) Integration Module</rdfs:label>
+        <mmo:hasScope>specific</mmo:hasScope>
+        <mmo:hasUseCase>Integration of SOHO concepts into the MMO</mmo:hasUseCase>
+        <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/soho#10091a01"/>
+        <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/soho#10063001"/>
+        <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/soho#100710001"/>
+        <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/soho#100850001"/>
+        <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/soho#10091601"/>
+        <mmo:isBFOCompliant>true</mmo:isBFOCompliant>
+      </mmo:OntologyModule>
+    </mmo:isPartOfModule>
+    <mmo:hasSource>SOHO</mmo:hasSource>
+    <dcterms:source>SOHO Concept 10091a01</dcterms:source>
+    <skos:exactMatch rdf:resource="http://www.semanticweb.org/navyarenjith/ontologies/2022/7/untitled-ontology-75#10091a01"/>
+    <skos:closeMatch rdf:resource="http://purl.bioontology.org/ontology/MESH/D016526"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://purl.org/mit/mmo/modules/soho#100710001">
+    <rdfs:label>Anxiety from community violence</rdfs:label>
+    <rdfs:comment>Psychological tension caused by fear or threat of violence in one's social or physical environment.</rdfs:comment>
+    <mmo:hasExternalParent rdf:resource="http://www.semanticweb.org/navyarenjith/ontologies/2022/7/untitled-ontology-75#10070001"/>
+    <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#PsychologicalDisposition"/>
+    <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/soho#Module"/>
+    <mmo:hasSource>SOHO</mmo:hasSource>
+    <dcterms:source>SOHO Concept 100710001</dcterms:source>
+    <skos:exactMatch rdf:resource="http://www.semanticweb.org/navyarenjith/ontologies/2022/7/untitled-ontology-75#100710001"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://purl.org/mit/mmo/modules/soho#10091601">
+    <rdfs:label>Financial stress</rdfs:label>
+    <rdfs:comment>Emotional and cognitive strain associated with economic hardship or financial insecurity.</rdfs:comment>
+    <mmo:hasExternalParent rdf:resource="http://www.semanticweb.org/navyarenjith/ontologies/2022/7/untitled-ontology-75#10091001"/>
+    <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#PsychologicalDisposition"/>
+    <mmo:isMappedTo rdf:resource="http://purl.bioontology.org/ontology/MESH/D000086522"/>
+    <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/soho#Module"/>
+    <mmo:hasSource>SOHO</mmo:hasSource>
+    <dcterms:source>SOHO Concept 10091601</dcterms:source>
+    <skos:exactMatch rdf:resource="http://www.semanticweb.org/navyarenjith/ontologies/2022/7/untitled-ontology-75#10091601"/>
+    <skos:closeMatch rdf:resource="http://purl.bioontology.org/ontology/MESH/D000086522"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://purl.org/mit/mmo/modules/soho#10063001">
+    <rdfs:label>Perceived discrimination from society</rdfs:label>
+    <rdfs:comment>Subjective perception of social exclusion or biased treatment that affects mental and emotional health.</rdfs:comment>
+    <mmo:hasExternalParent rdf:resource="http://www.semanticweb.org/navyarenjith/ontologies/2022/7/untitled-ontology-75#10060001"/>
+    <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#SocialRelationalQuality"/>
+    <mmo:isMappedTo rdf:resource="http://purl.bioontology.org/ontology/MESH/D000091563"/>
+    <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/soho#Module"/>
+    <mmo:hasSource>SOHO</mmo:hasSource>
+    <dcterms:source>SOHO Concept 10063001</dcterms:source>
+    <skos:exactMatch rdf:resource="http://www.semanticweb.org/navyarenjith/ontologies/2022/7/untitled-ontology-75#10063001"/>
+    <skos:closeMatch rdf:resource="http://purl.bioontology.org/ontology/MESH/D000091563"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://purl.org/mit/mmo/modules/soho#100850001">
+    <rdfs:label>Lower earning</rdfs:label>
+    <rdfs:comment>Reduced income level that constrains personal resources and contributes to social and health disadvantages.</rdfs:comment>
+    <mmo:hasExternalParent rdf:resource="http://www.semanticweb.org/navyarenjith/ontologies/2022/7/untitled-ontology-75#10080001"/>
+    <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#EconomicValueQuality"/>
+    <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/soho#Module"/>
+    <mmo:hasSource>SOHO</mmo:hasSource>
+    <dcterms:source>SOHO Concept 100850001</dcterms:source>
+    <skos:exactMatch rdf:resource="http://www.semanticweb.org/navyarenjith/ontologies/2022/7/untitled-ontology-75#100850001"/>
+  </owl:Class>
+</rdf:RDF>
